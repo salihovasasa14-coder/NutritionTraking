@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ваша цель"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выберите цель:"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <RadioGroup
+        android:id="@+id/goalGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp">
+
+        <RadioButton
+            android:id="@+id/weightLoss"
+            android:text="Похудение"
+            android:checked="true"/>
+
+        <RadioButton
+            android:id="@+id/maintenance"
+            android:text="Поддержание веса"/>
+
+        <RadioButton
+            android:id="@+id/weightGain"
+            android:text="Набор веса"/>
+
+    </RadioGroup>
+
+    <EditText
+        android:id="@+id/currentWeight"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ваш текущий вес (кг)"
+        android:inputType="numberDecimal"
+        android:autofillHints="weight"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/targetWeight"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Желаемый вес (кг)"
+        android:inputType="numberDecimal"
+        android:autofillHints="weight"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/continueBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Продолжить"/>
+
+</LinearLayout>
+
+
+
